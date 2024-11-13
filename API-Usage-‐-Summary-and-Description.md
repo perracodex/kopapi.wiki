@@ -1,5 +1,3 @@
-## Summary and Description
-
 Provide a brief summary and detailed description of the endpoint:
 
 ```kotlin
