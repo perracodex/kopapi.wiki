@@ -5,7 +5,7 @@
   - #### [Top Level Tags](https://github.com/perracodex/kopapi/wiki/04.-Plugin:-Tags)
 
 * ### API
-  - #### [Usage](https://github.com/perracodex/kopapi/wiki/05.-API-Usage)
+  - #### [Usage](https://github.com/perracodex/kopapi/wiki/05.-API-Usage:-Routes)
   - #### [Summary and Description](https://github.com/perracodex/kopapi/wiki/06.-API-Usage:-Summary-and-Description)
   - #### [Path Operation Tags](https://github.com/perracodex/kopapi/wiki/07.-API-Usage:-Path-Operation-Tags)
   - #### [Parameters](https://github.com/perracodex/kopapi/wiki/08.-API-Usage:-Parameters)
