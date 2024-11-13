@@ -1,8 +1,8 @@
 * ### Plugin
-  - #### [Plugin Configuration](https://github.com/perracodex/kopapi/wiki/01.-Plugin-%E2%80%90-Configuration)
-  - #### [Servers](https://github.com/perracodex/kopapi/wiki/02.-Plugin-%E2%80%90-Registering-Server-Configurations)
-  - #### [Security](https://github.com/perracodex/kopapi/wiki/03.-Plugin-%E2%80%90-Adding-Security-Schemes)
-  - #### [Top Level Tags](https://github.com/perracodex/kopapi/wiki/04.-Plugin-%E2%80%90-Top%E2%80%90Level-Tags)
+  - #### [Plugin Configuration](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Configuration)
+  - #### [Servers](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Registering-Server-Configurations)
+  - #### [Security](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Adding-Security-Schemes)
+  - #### [Top Level Tags](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Top%E2%80%90Level-Tags)
 
 * ### API
   - #### [API Usage](.wiki/02-api-usage/01-route-api.md)
