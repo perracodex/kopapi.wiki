@@ -11,7 +11,7 @@
   - #### [Parameters](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Parameters)
   - #### [Request Body](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Request-Body)
   - #### [Responses](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Responses)
-  - #### [Security](.wiki/02-api-usage/07-security.md)
+  - #### [Security](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Security)
   - #### [Servers](.wiki/02-api-usage/08-servers.md)
   - #### [Schema Annotation](.wiki/02-api-usage/09-schema-annotation.md)
   - #### [Path-Level Metadata](.wiki/02-api-usage/10-path-level-metadata.md)
