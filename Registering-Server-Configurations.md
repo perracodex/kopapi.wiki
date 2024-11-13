@@ -1,5 +1,3 @@
-## Registering Server Configurations
-
 The plugin allows to register a list of servers to include in the OpenAPI schema.
 
 Optionally the configuration can include variables to define server URLs with placeholders.
