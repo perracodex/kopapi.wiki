@@ -1,5 +1,5 @@
 * ### Plugin
-  - #### [Plugin Configuration](https://github.com/perracodex/kopapi/blob/main/.wiki/01-plugin/01-configuration.md)
+  - #### [Plugin Configuration](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Configurations)
   - #### [Servers](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Registering-Server-Configurations)
   - #### [Security](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Adding-Security-Schemes)
   - #### [Top Level Tags](https://github.com/perracodex/kopapi/wiki/Plugin-%E2%80%90-Top%E2%80%90Level-Tags)
