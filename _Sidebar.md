@@ -26,6 +26,6 @@
   - #### [Basic Request](https://github.com/perracodex/kopapi/wiki/19.--Examples:-Basic-Request)
   - #### [Multiple Responses](https://github.com/perracodex/kopapi/wiki/20.-Examples:-Multiple-Responses)
   - #### [RequestBody](https://github.com/perracodex/kopapi/wiki/21.-Examples:-Request-Body)
-  - #### [Multipart](.wiki/04-examples/05-multipart.md)
+  - #### [Multipart](https://github.com/perracodex/kopapi/wiki/22.-Examples:-Multi%E2%80%90Part)
   - #### [Security](.wiki/04-examples/06-security.md)
   - #### [Schema Annotation](.wiki/04-examples/07-schema-annotation.md)
