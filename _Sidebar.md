@@ -9,7 +9,7 @@
   - #### [Summary and Description](https://github.com/perracodex/kopapi/wiki/06.-API-Usage:-Summary-and-Description)
   - #### [Path Operation Tags](https://github.com/perracodex/kopapi/wiki/07.-API-Usage:-Path-Operation-Tags)
   - #### [Parameters](https://github.com/perracodex/kopapi/wiki/08.-API-Usage:-Parameters)
-  - #### [Request Body](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Request-Body)
+  - #### [Request Body](https://github.com/perracodex/kopapi/wiki/09.-API-Usage:-Request-Body)
   - #### [Responses](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Responses)
   - #### [Security](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Security)
   - #### [Servers](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Servers)
