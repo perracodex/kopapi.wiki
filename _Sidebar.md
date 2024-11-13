@@ -24,7 +24,7 @@
 * ### Examples
   - #### [Plugin Setup](https://github.com/perracodex/kopapi/wiki/18.-Examples:-Plugin-Setup)
   - #### [Basic Request](https://github.com/perracodex/kopapi/wiki/19.--Examples:-Basic-Request)
-  - #### [Multiple Responses](.wiki/04-examples/03-multiple-responses.md)
+  - #### [Multiple Responses](https://github.com/perracodex/kopapi/wiki/20.-Examples:-Multiple-Responses)
   - #### [RequestBody](.wiki/04-examples/04-request-body.md)
   - #### [Multipart](.wiki/04-examples/05-multipart.md)
   - #### [Security](.wiki/04-examples/06-security.md)
