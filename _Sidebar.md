@@ -19,7 +19,7 @@
 * ### Internals
   - #### [Debug Panel](https://github.com/perracodex/kopapi/wiki/15.-Internals:-Debug-Panel)
   - #### [Type Conflicts](https://github.com/perracodex/kopapi/wiki/16.-Internals:-Conflict-Detection)
-  - #### [Type Introspection](.wiki/03-internals/03-type-introspection.md)
+  - #### [Type Introspection](https://github.com/perracodex/kopapi/wiki/17.-Internals:-Type-Introspection)
 
 * ### Examples
   - #### [Plugin Setup](.wiki/04-examples/01-plugin-setup.md)
