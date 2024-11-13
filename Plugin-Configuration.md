@@ -1,5 +1,3 @@
-## Plugin Configuration
-
 ### Configuration Properties
 
 The `KopapiConfig` provides several properties to define the URLs for your OpenAPI schemas, Swagger UI, and debugging endpoints.
