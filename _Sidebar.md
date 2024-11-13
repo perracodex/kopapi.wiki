@@ -11,10 +11,10 @@
   - #### [Parameters](https://github.com/perracodex/kopapi/wiki/08.-API-Usage:-Parameters)
   - #### [Request Body](https://github.com/perracodex/kopapi/wiki/09.-API-Usage:-Request-Body)
   - #### [Responses](https://github.com/perracodex/kopapi/wiki/10.-API-Usage:-Responses)
-  - #### [Security](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Security)
-  - #### [Servers](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Servers)
-  - #### [Schema Annotation](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-@Schema-Annotation)
-  - #### [Path-Level Metadata](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Path%E2%80%90Level-Metadata)
+  - #### [Security](https://github.com/perracodex/kopapi/wiki/11.-API-Usage:-Security)
+  - #### [Servers](https://github.com/perracodex/kopapi/wiki/12.-API-Usage:-Servers)
+  - #### [Schema Annotation](https://github.com/perracodex/kopapi/wiki/13.-API-Usage:-@Schema-Annotation)
+  - #### [Path-Level Metadata](https://github.com/perracodex/kopapi/wiki/14.-API-Usage:-Path--Level-Metadata)
 
 * ### Internals
   - #### [Debug Panel](.wiki/03-internals/01-debug-panel.md)
