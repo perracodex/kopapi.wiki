@@ -14,7 +14,7 @@
   - #### [Security](https://github.com/perracodex/kopapi/wiki/11.-API-Usage:-Security)
   - #### [Servers](https://github.com/perracodex/kopapi/wiki/12.-API-Usage:-Servers)
   - #### [Schema Annotation](https://github.com/perracodex/kopapi/wiki/13.-API-Usage:-@Schema-Annotation)
-  - #### [Path-Level Metadata](https://github.com/perracodex/kopapi/wiki/14.-API-Usage:-Path--Level-Metadata)
+  - #### [Path-Level Metadata](https://github.com/perracodex/kopapi/wiki/14.-API-Usage:-Path%E2%80%90Level-Metadata)
 
 * ### Internals
   - #### [Debug Panel](.wiki/03-internals/01-debug-panel.md)
