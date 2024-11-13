@@ -17,7 +17,7 @@
   - #### [Path-Level Metadata](https://github.com/perracodex/kopapi/wiki/14.-API-Usage:-Path%E2%80%90Level-Metadata)
 
 * ### Internals
-  - #### [Debug Panel](.wiki/03-internals/01-debug-panel.md)
+  - #### [Debug Panel](https://github.com/perracodex/kopapi/wiki/15.-Internals:-Debug-Panel)
   - #### [Type Conflicts](.wiki/03-internals/02-type-conflicts.md)
   - #### [Type Introspection](.wiki/03-internals/03-type-introspection.md)
 
