@@ -22,7 +22,7 @@
   - #### [Type Introspection](https://github.com/perracodex/kopapi/wiki/17.-Internals:-Type-Introspection)
 
 * ### Examples
-  - #### [Plugin Setup](.wiki/04-examples/01-plugin-setup.md)
+  - #### [Plugin Setup](https://github.com/perracodex/kopapi/wiki/18.-Examples:-Plugin-Setup)
   - #### [Basic Request](.wiki/04-examples/02-basic-request.md)
   - #### [Multiple Responses](.wiki/04-examples/03-multiple-responses.md)
   - #### [RequestBody](.wiki/04-examples/04-request-body.md)
