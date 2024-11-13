@@ -13,7 +13,7 @@
   - #### [Responses](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Responses)
   - #### [Security](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Security)
   - #### [Servers](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-Servers)
-  - #### [Schema Annotation](.wiki/02-api-usage/09-schema-annotation.md)
+  - #### [Schema Annotation](https://github.com/perracodex/kopapi/wiki/API-Usage-%E2%80%90-@Schema-Annotation)
   - #### [Path-Level Metadata](.wiki/02-api-usage/10-path-level-metadata.md)
 
 * ### Internals
