@@ -18,7 +18,7 @@
 
 * ### Internals
   - #### [Debug Panel](https://github.com/perracodex/kopapi/wiki/15.-Internals:-Debug-Panel)
-  - #### [Type Conflicts](.wiki/03-internals/02-type-conflicts.md)
+  - #### [Type Conflicts](https://github.com/perracodex/kopapi/wiki/16.-Internals:-Conflict-Detection)
   - #### [Type Introspection](.wiki/03-internals/03-type-introspection.md)
 
 * ### Examples
