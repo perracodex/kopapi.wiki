@@ -43,7 +43,7 @@ Add the library to your project gradle dependencies. Make sure to replace `1.0.3
 
 ```kotlin
 dependencies {
-  implementation("io.github.perracodex:kopapi:1.0.3")
+  implementation("io.github.perracodex:kopapi:1.0.4")
 }
 ```
 
@@ -51,7 +51,7 @@ dependencies {
 
 | **Kopapi** | **Ktor**  |
 |------------|-----------|
-| 1.0.3      | \>= 3.0.0 |
+| 1.0.4      | \>= 3.0.0 |
 
 ---
 
