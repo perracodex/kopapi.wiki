@@ -26,7 +26,7 @@ get("/items/{data_id}") {
 
 ### Characteristics:
 
-* Lightweight and minimally invasive integration.
+* Minimally invasive integration.
 * Provides `Swagger UI` and `ReDoc` out of the box for testing and documentation.
 * Flexible and expressive `DSL` builder.
 * No unnatural modifications to your routes. Just add the `api` documentation block after it.
