@@ -19,8 +19,8 @@ get("/items/{data_id}") {
   pathParameter<Uuid>("data_id") { description = "The data set Id." }
   queryParameter<String>("item_id") { description = "Optional item Id to locate." }
   response<List<Item>>(status = HttpStatusCode.OK) { description = "Successful fetch." }
-  defaultResponse { description = "Unexpected issue." }
   response(status = HttpStatusCode.NotFound) { description = "Data not found." }
+  defaultResponse { description = "Unexpected issue." }
   bearerSecurity(name = "Authentication") { description = "Access to data." }
 }
 ```
