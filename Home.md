@@ -19,6 +19,7 @@ get("/items/{data_id}") {
   pathParameter<Uuid>("data_id") { description = "The data set Id." }
   queryParameter<String>("item_id") { description = "Optional item Id to locate." }
   response<List<Item>>(status = HttpStatusCode.OK) { description = "Successful fetch." }
+  defaultResponse { description = "Unexpected issue." }
   response(status = HttpStatusCode.NotFound) { description = "Data not found." }
   bearerSecurity(name = "Authentication") { description = "Access to data." }
 }
@@ -51,6 +52,7 @@ dependencies {
 
 | **Kopapi** | **Ktor**  | **Kotlin** |
 |------------|-----------|------------|
+| 1.0.14     | \>= 3.2.3 | \>= 2.2.0  |
 | 1.0.13     | \>= 3.1.2 | \>= 2.1.20 |
 | 1.0.12     | = 3.1.1   | = 2.1.10   |
 
